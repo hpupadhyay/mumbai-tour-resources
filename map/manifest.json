@@ -1,0 +1,10 @@
+{
+  "map": {
+    "version": 2,
+    "name": "Mumbai - OpenStreetMap",
+    "file": "mumbai-map.json",
+    "sha256": "a6b07a596dd6f16316b9e51a60aa58358ca28ccc0876a19b8dd4865d20da3005",
+    "bytes": 78878,
+    "attribution": "Map data (c) OpenStreetMap contributors (ODbL)"
+  }
+}
